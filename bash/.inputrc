@@ -1,0 +1,47 @@
+# =====================================================================
+# ~/.inputrc - Vi mode + dynamic prompt indicator
+# =====================================================================
+
+# 1. VI MODE CONFIGURATION
+set editing-mode vi
+set keymap vi-command
+
+# Show vi mode in the prompt
+set show-mode-in-prompt on
+
+# Insert mode indicator (cyan [I] + space)
+set vi-ins-mode-string "\1\033[36m\2[I]\1\033[0m\2 "
+
+# Command/normal mode indicator (green [N] + space)
+set vi-cmd-mode-string "\1\033[32m\2[N]\1\033[0m\2 "
+
+# 2. HISTORY SEARCH ENHANCEMENTS
+"\e[A": history-search-backward
+"\e[B": history-search-forward
+
+# 3. WORD MOVEMENT (VI-STYLE)
+"\e[1;5C": forward-word
+"\e[1;5D": backward-word
+"\e[5C": forward-word
+"\e[5D": backward-word
+
+# 4. COMPLETION ENHANCEMENTS
+set completion-ignore-case on
+set show-all-if-ambiguous on
+set mark-symlinked-directories on
+set page-completions off
+
+# 5. VISUAL ENHANCEMENTS
+set colored-stats on
+set visible-stats on
+set bell-style none
+
+# 6. TERMINAL ENHANCEMENTS
+set input-meta on
+set output-meta on
+set horizontal-scroll-mode off
+
+# =====================================================================
+# End of ~/.inputrc
+# =====================================================================
+

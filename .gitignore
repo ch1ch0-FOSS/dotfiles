@@ -1,0 +1,28 @@
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+.#*
+
+# Cache directories
+.cache/
+.local/share/
+.local/state/
+
+# Backup files
+*.bak
+*.backup
+
+# Logs
+*.log
+
+# Sensitive configs (should be in private repo)
+secrets/
+private/
+
+# Beads data
+beads-data/
