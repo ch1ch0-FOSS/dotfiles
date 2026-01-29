@@ -1,0 +1,144 @@
+###############################################################################
+#
+#    __          _
+#    \ \   _ __ | |__
+#     \ \ | '_ \| '_ \
+#     / / | | | | |_) |
+#    /_/  |_| |_|_.__/
+#
+###############################################################################
+#!/usr/bin/env bash
+###############################################################################
+# .nbrc - RHEL/RHCSA OPTIMIZED CONFIGURATION
+#
+# Edit this file manually or manage settings using the `nb settings`
+# subcommand. Configuration options are set as environment variables, e.g.:
+#   export NB_ENCRYPTION_TOOL=gpg
+#
+# https://github.com/xwmx/nb
+###############################################################################
+
+# Export all variables for external access
+###############################################################################
+# .nbrc
+#
+# Configuration file for `nb`, a command line note-taking, bookmarking,
+# and knowledge base application with encryption, search, Git-backed syncing,
+# and more in a single portable script.
+#
+# Edit this file manually or manage settings using the `nb settings`
+# subcommand. Configuration options are set as environment variables, e.g.:
+#   export NB_ENCRYPTION_TOOL=gpg
+#
+# https://github.com/xwmx/nb
+###############################################################################
+
+###############################################################################
+# Editor and display
+###############################################################################
+
+# Editor integration
+export NB_EDITOR="vim"               # Primary editor (default: $EDITOR)
+export NB_PAGER="less -R"            # Pager for nb output ('-R' for better handling of colors/ANSI)
+
+# Browser integration (terminal and GUI)
+export NB_BROWSER="w3m"              # Terminal browser for rendering and browsing
+export NB_GUI_BROWSER="vimb"         # GUI browser for external/JS-heavy pages (Optional)
+
+# Listing and layout
+export NB_LIMIT=25                   # Default number of items to display in nb ls
+export NB_HEADER=2                   # Header detail level (2 = full header)
+export NB_FOOTER=0                   # Show footer commands (0 to hide)
+export NB_FOLDERS_FIRST=1            # Show folders first
+# Icon configuration (JetBrains Mono Nerd Font icons)
+export NB_INDICATOR_PINNED=""           # Visual pinning marker
+export NB_INDICATOR_BOOKMARK=""         # Bookmark indicator
+export NB_INDICATOR_TODO=" "             # Todo indicator (note space after icon)
+export NB_INDICATOR_ENCRYPTED=""       # Encrypted indicator
+export NB_INDICATOR_FOLDER=""          # Folder indicator
+
+# Color and syntax themes
+export NB_COLOR_THEME="solarized-dark"  # Eye-friendly for long sessions 
+export NB_SYNTAX_THEME="base16-eighties.dark"
+
+###############################################################################
+# Notebook defaults
+###############################################################################
+
+# Default note format and templates
+export NB_DEFAULT_EXTENSION="md"                  # Create notes as Markdown
+# Example: generic note template (if present)
+export NB_DEFAULT_TEMPLATE="$HOME/.nb-templates/generic.md"
+
+# Notebook root directory (use default ~/.nb unless you need a custom path)
+# export NB_DIR="$HOME/.nb"
+
+###############################################################################
+# Tool integration (optional enhancements)
+###############################################################################
+ 
+# Tool integration (your specified stack)
+export NB_MARKDOWN_TOOL="glow"              # Terminal markdown
+export NB_IMAGE_TOOL="chafa"                 # Image display
+export NB_DATA_TOOL="vd"                    # VisiData for tabular data
+export NB_DIRECTORY_TOOL="lsd"               # ls replacement (lsd)
+
+# COMPLETE Pandoc integration (all formats)
+export NB_PANDOC_TOOL="pandoc"
+export NB_EXPORT_TOOL="pandoc"
+export NB_PANDOC_FORMATS="html,pdf,latex,docx,epub,odf"
+export NB_PANDOC_OPTIONS="--standalone --smart"
+export NB_PANDOC_PDF_ENGINE="wkhtmltopdf"
+export NB_PANDOC_CSS="$HOME/.nb-templates/export.css"
+
+# RHEL security and compliance
+export NB_DEFAULT_PERMS="600"
+export NB_GIT_PERMISSIONS="644"
+export NB_BACKUP_ENCRYPTION=0               # Disabled (disk encryption sufficient)
+
+# Forgejo Git integration (nb-kb repository)
+export NB_REMOTE_URL="git@srv-m1m:nb-kb.git"
+export NB_REMOTE_NAME="origin"
+
+# Local web server backend used by nb browse
+export NB_BROWSE_SERVER_TOOL="ncat"
+
+###############################################################################
+# Encryption and sync
+###############################################################################
+
+# Encryption tool for encrypted notes
+export NB_ENCRYPTION_TOOL="gpg"  # gpg or openssl are both acceptable
+
+# Sync and encryption (unchanged)
+export NB_ENCRYPTION_TOOL="gpg"
+export NB_AUTO_SYNC=1
+export NB_AUTO_SYNC_SECONDS=60
+
+# Export all variables for external access
+export NB_EDITOR NB_PAGER NB_BROWSER NB_GUI_BROWSER NB_LIMIT NB_HEADER NB_FOOTER NB_FOLDERS_FIRST
+export NB_COLOR_THEME NB_SYNTAX_THEME NB_DEFAULT_EXTENSION NB_DEFAULT_TEMPLATE NB_DIR
+export NB_MARKDOWN_TOOL NB_IMAGE_TOOL NB_DATA_TOOL NB_DIRECTORY_TOOL NB_BROWSE_SERVER_TOOL
+export NB_PANDOC_TOOL NB_EXPORT_TOOL NB_PANDOC_FORMATS NB_PANDOC_OPTIONS NB_PANDOC_PDF_ENGINE
+export NB_PANDOC_CSS NB_DEFAULT_PERMS NB_GIT_PERMISSIONS NB_BACKUP_ENCRYPTION NB_ENCRYPTION_TOOL
+export NB_AUTO_SYNC NB_AUTO_SYNC_SECONDS NB_REMOTE_URL NB_REMOTE_NAME NB_GLOBAL_NOTEBOOKS NB_DAILY_TEMPLATE
+export NB_PINNED_PATTERN NB_BOOKMARK_ICON NB_TODO_ICON NB_ENCRYPTED_ICON NB_FOLDER_ICON
+
+# Terminal font and emoji optimization
+export LANG=en_US.UTF-8
+export LC_ALL=en_US.UTF-8
+export TERM=xterm-256color
+
+###############################################################################
+# NOTEBOOK STRUCTURE
+###############################################################################
+# Minimal global notebooks
+export NB_GLOBAL_NOTEBOOKS="home,inbox,reference,code,journal,bookmarks"
+# Daily plugin integration
+export NB_DAILY_TEMPLATE="$HOME/.nb-templates/daily.md" 
+
+export EDITOR="nvim" # Set by `nb` • Sat Jan 24 09:43:39 PM PST 2026
+
+export NB_LIMIT="${NB_LIMIT:-50}" # Set by `nb` • Sat Jan 24 09:43:41 PM PST 2026
+
+export NB_COLOR_THEME="${NB_COLOR_THEME:-console}" # Set by `nb` • Sat Jan 24 10:12:44 PM PST 2026
