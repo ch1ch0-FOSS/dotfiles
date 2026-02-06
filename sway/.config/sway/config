@@ -1,188 +1,34 @@
-# Professional Vi-Centric Sway Configuration  
-# ThinkPad T480 | Fedora 43 Server | Stock Compliant
+# Sway Main Configuration - Modular Structure
+# ThinkPad T480 | Modular | Essential Components
+# This file replaces monolithic config with modular includes
 
 # ──────────────────────────────────────────────────────
-# VARIABLES                                         \n# ──────────────────────────────────────────────────────
+# MODULAR CONFIGURATION INCLUDES                    
+# ──────────────────────────────────────────────────────
+# Best practice order: foundation → hardware → services → user experience
 
-set $mod Mod4
-set $term foot
-set $browser vimb
+# Foundation (variables, colors, fonts, paths)
+include /home/ch1ch0/.config/sway/config.d/00-variables.conf
+
+# Hardware configuration (inputs, touchpad, trackpoint)
+include /home/ch1ch0/.config/sway/config.d/10-inputs.conf
+
+# Display configuration (outputs, resolution)
+include /home/ch1ch0/.config/sway/config.d/20-outputs.conf
+
+# Background processes (autostart applications)
+include /home/ch1ch0/.config/sway/config.d/50-autostart.conf
+
+# Window management keybindings
+include /home/ch1ch0/.config/sway/config.d/30-keybindings.conf
+
+# Status bar configuration
+include /home/ch1ch0/.config/sway/config.d/40-bar.conf
+
+# Window rules and assignments
+include /home/ch1ch0/.config/sway/config.d/99-rules.conf
 
 # ──────────────────────────────────────────────────────
-# INPUT CONFIGURATION                                \n# ──────────────────────────────────────────────────────
-
-input * {
-    xkb_options caps:escape
-    repeat_delay 200
-    repeat_rate 30
-}
-
-input "type:pointing_stick" {
-    pointer_accel 0.3
-    scroll_method on_button_down
-    scroll_button BTN_MIDDLE
-    dwt enabled
-}
-
-input "type:touchpad" {
-    tap enabled
-    natural_scroll enabled
-    dwt enabled
-    pointer_accel 0.5
-}
-
-seat * hide_cursor 3000
-
-# ──────────────────────────────────────────────────────
-# APPEARANCE & THEME                                \n# ──────────────────────────────────────────────────────
-
-set $bg #000000
-set $fg #ffffff
-set $active #00ff00
-set $inactive #333333
-
-client.focused $active $bg $fg $active $bg
-client.focused_inactive $inactive $bg $fg $inactive $bg
-client.unfocused $inactive $bg $fg $inactive $bg
-client.urgent $active $bg $fg $active $bg
-
-font pango:JetBrains Mono 11
-
-# Stock functionality - restore essential floating and resize support
-floating_modifier $mod normal
-bindsym $mod+space focus mode_toggle
-bindsym $mod+a focus parent
-
-# Theme-matched title bars with green/white/black theme
-default_border normal 2
-default_floating_border normal 2
-titlebar_border_thickness 2
-titlebar_padding 6 3
-hide_edge_borders none
-
-# Gaps setup (minimal with workspace centering via bar)
-gaps inner 5
-gaps horizontal  20 
-gaps bottom 5 
-
-# ──────────────────────────────────────────────────────
-# KEYBINDINGS                                      
-# ──────────────────────────────────────────────────────
-
-# Focus navigation - preserve stock arrows + add Vi
-# bindsym $mod+Left focus left
-# bindsym $mod+Down focus down
-# bindsym $mod+Up focus up
-# bindsym $mod+Right focus right
-bindsym $mod+h focus left
-bindsym $mod+j focus down
-bindsym $mod+k focus up
-bindsym $mod+l focus right
-
-# Move windows - preserve stock arrows + add Vi
-# bindsym $mod+Shift+Left move left
-# bindsym $mod+Shift+Down move down
-# bindsym $mod+Shift+Up move up
-# bindsym $mod+Shift+Right move right
-bindsym $mod+Shift+h move left
-bindsym $mod+Shift+j move down
-bindsym $mod+Shift+k move up
-bindsym $mod+Shift+l move right
-
-# Basic window management -  stock commands
-bindsym $mod+Shift+q kill
-bindsym $mod+Shift+c reload
-bindsym $mod+f fullscreen
-bindsym $mod+Shift+space floating toggle
-
-# Layouts - stock commands
-bindsym $mod+s layout stacking
-bindsym $mod+w layout tabbed
-bindsym $mod+e layout toggle split
-bindsym $mod+v splitv
-bindsym $mod+b splith
-
-# Application launchers
-bindsym $mod+Return exec $term
-bindsym $mod+Shift+Return exec $term tmux new-session -A -s main
-
-# Simple application launcher
-bindsym $mod+d exec wmenu-run
-
-# Browser launcher
-bindsym $mod+Ctrl+b exec $browser
-
-# Resize mode (stock arrows only - hjkl preserved for navigation)
-mode "resize" {
-    bindsym Left resize shrink width 10px
-    bindsym Down resize grow height 10px
-    bindsym Up resize shrink height 10px
-    bindsym Right resize grow width 10px
-    bindsym Return mode "default"
-    bindsym Escape mode "default"
-}
-bindsym $mod+r mode "resize"
-
-# Scratchpad functionality (stock)
-bindsym $mod+Shift+minus move scratchpad
-bindsym $mod+minus scratchpad show
-
-# Workspace management - standard stock
-bindsym $mod+1 workspace number 1
-bindsym $mod+2 workspace number 2
-bindsym $mod+3 workspace number 3
-bindsym $mod+4 workspace number 4
-bindsym $mod+5 workspace number 5
-bindsym $mod+6 workspace number 6
-bindsym $mod+7 workspace number 7
-bindsym $mod+8 workspace number 8
-bindsym $mod+9 workspace number 9
-bindsym $mod+0 workspace number 10
-
-bindsym $mod+Shift+1 move container to workspace number 1
-bindsym $mod+Shift+2 move container to workspace number 2
-bindsym $mod+Shift+3 move container to workspace number 3
-bindsym $mod+Shift+4 move container to workspace number 4
-bindsym $mod+Shift+5 move container to workspace number 5
-bindsym $mod+Shift+6 move container to workspace number 6
-bindsym $mod+Shift+7 move container to workspace number 7
-bindsym $mod+Shift+8 move container to workspace number 8
-bindsym $mod+Shift+9 move container to workspace number 9
-bindsym $mod+Shift+0 move container to workspace number 10
-
-# System controls
-bindsym $mod+Shift+e exec swaynag -t warning -m 'Exit sway?' -b 'Yes' 'swaymsg exit'
-
-# ──────────────────────────────────────────────────────
-# BAR CONFIGURATION                                  
-# ──────────────────────────────────────────────────────
-
-bar {
-    font pango:JetBrains Mono 11
-    status_command /home/ch1ch0/.config/sway/status.sh
-    position top
-    height 20 
-    
-    colors {
-        background $bg
-        statusline $fg
-        separator $active
-        focused_workspace $active $bg $fg
-        active_workspace $inactive $bg $fg
-        inactive_workspace $inactive $bg $fg
-        urgent_workspace $active $bg $fg
-    }
-    workspace_buttons yes
-}
-
-# ──────────────────────────────────────────────────────
-# OUTPUT CONFIGURATION                                \n# ──────────────────────────────────────────────────────
-
-output eDP-1 mode 1920x1080@60Hz position 0,0 bg $bg solid_color
-
-# ──────────────────────────────────────────────────────
-# FUNCTION KEYS (STOCK XF86)                       \n# ──────────────────────────────────────────────────────
-
-# Note: XF86 key names will need to be verified on this system
-# Common alternatives: XF86AudioMute, XF86AudioLowerVolume, XF86AudioRaiseVolume
-# If these don't work, run: swaymsg -t get_inputs to see available key names
+# END OF MODULAR CONFIGURATION                         
+# ──────────────────────────────────────────────
+# Last updated: 2026-02-05T14:06:49Z
