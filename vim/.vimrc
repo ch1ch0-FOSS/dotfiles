@@ -42,6 +42,19 @@ highlight CursorLineNr ctermfg=7  ctermbg=0
 highlight Search       ctermfg=0  ctermbg=3
 highlight IncSearch    ctermfg=0  ctermbg=3
 highlight Visual       ctermfg=0  ctermbg=2
+highlight CursorLine   ctermfg=NONE ctermbg=NONE guibg=NONE guifg=NONE
+
+" Cursor mode indication (insert vs normal)
+
+" Insert mode cursor: blinking block
+" Normal mode cursor: blinking block (default)
+" Color differentiation via highlight groups
+let &t_SI = "\e[6 q"      " Insert mode: steady bar cursor (some terminals)
+let &t_SR = "\e[3 q"     " Replace mode: underline cursor
+let &t_EI = "\e[2 q"     " Normal mode: block cursor
+
+" NOTE: Cursor color by mode (DECSCUSR) disabled - causes escape code
+" leakage in some terminals. Use cursor SHAPE only (above).
 
 " ---------------------------------------------------------------------
 " 3. Indentation (shell, YAML, configs)
