@@ -58,26 +58,25 @@ if [ -f /etc/bash_completion ] && ! shopt -oq posix; then
 fi
 
 # 10. ESSENTIAL ALIASES
-alias ll='ls -alF'
-alias la='ls -A'
-alias l='ls -CF'
-alias ..='cd ..'
-alias ...='cd ../..'
-alias gst='git status'
-alias gco='git checkout'
-alias gbr='git branch'
-alias glog='git log --oneline -10'
-alias bd='~/.local/bin/bd'
-alias beads='~/.local/bin/bd'
+#alias ll='ls -alF'
+#alias la='ls -A'
+#alias l='ls -CF'
+#alias ..='cd ..'
+#alias ...='cd ../..'
+#alias gst='git status'
+#alias gco='git checkout'
+#alias gbr='git branch'
+#alias glog='git log --oneline -10'
+#alias beads='~/.local/bin/bd'
 
-if command -v lsd >/dev/null 2>&1; then
-    alias ls='lsd'
-    alias ll='lsd -alF'
-    alias la='lsd -A'
-    alias l='lsd -CF'
-fi
+#if command -v lsd >/dev/null 2>&1; then
+#    alias ls='lsd'
+#    alias ll='lsd -alF'
+#    alias la='lsd -A'
+#    alias l='lsd -CF'
+#fi
 
-# 11. DOTFILE FUNCTIONS
+# 13. DOTFILE FUNCTIONS
 stow_sync() {
     cd "$HOME/.dotfiles" 2>/dev/null || return
     git pull origin main
@@ -85,7 +84,31 @@ stow_sync() {
 }
 
 # =====================================================================
+# 14. SSH Agent Management (via keychain)
+# =====================================================================
+# Use keychain for persistent SSH agent across sessions
+if command -v keychain >/dev/null 2>&1; then
+    eval $(keychain --eval --quiet ~/.ssh/id_ed25519 ~/.ssh/id_ed25519_forgejo)
+fi
+
+# =====================================================================
+# 15. LOCAL OVERRIDES
+# =====================================================================
+# Load local overrides if they exist
+[ -f ~/.bashrc.local ] && source ~/.bashrc.local
+
+# =====================================================================
 # End of ~/.bashrc
 # =====================================================================
 
+
+# =====================================================================
+# System Info via FastFetch 
+# =====================================================================
+fastfetch
+# =====================================================================
+
 export PATH="/home/ch1ch0/bin:$PATH"
+export PATH="$HOME/bin:$PATH"
+export PATH="$HOME/iac/bin:$PATH"
+export QWEN_HISTORY_DIR="$HOME/iac/.qwen"

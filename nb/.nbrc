@@ -97,7 +97,7 @@ export NB_GIT_PERMISSIONS="644"
 export NB_BACKUP_ENCRYPTION=0               # Disabled (disk encryption sufficient)
 
 # Forgejo Git integration (nb-kb repository)
-export NB_REMOTE_URL="git@srv-m1m:nb-kb.git"
+export NB_REMOTE_URL="ssh://forgejo@srv-m1m.tail929915.ts.net:2222/ch1ch0/nb-kb.git"
 export NB_REMOTE_NAME="origin"
 
 # Local web server backend used by nb browse

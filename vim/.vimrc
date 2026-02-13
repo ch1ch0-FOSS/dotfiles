@@ -172,6 +172,11 @@ if executable('wl-copy') && executable('wl-paste')
 endif
 
 " ---------------------------------------------------------------------
+" Qwen LLMs on srv-m1m - Use as local agent worker
+" ---------------------------------------------------------------------
+vnoremap <leader>qc :<C-u>write !QWEN_PROJECT=iac-code qwen-session "Review this code and suggest improvements:"<CR>
+
+" ---------------------------------------------------------------------
 " 12. Notes
 " ---------------------------------------------------------------------
 " - Core vi keys are unchanged: h/j/k/l, i/a/o, dd/yy/p, :w/:q, ZZ etc.
