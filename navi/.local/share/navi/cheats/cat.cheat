@@ -1,0 +1,13 @@
+% cat, file, linux
+
+# View file contents
+cat <file>
+
+# View file with line numbers
+cat -n <file>
+
+# View multiple files
+cat <file1> <file2>
+
+# Create file with content
+cat > <file>

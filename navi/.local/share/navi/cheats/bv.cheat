@@ -1,0 +1,39 @@
+% bv, beads, list
+
+# List issues with optional filter and priority
+bv list [open|closed|ready|blocked] [P0-P4]
+
+% bv, beads, ready
+
+# Show ready issues (no blockers)
+bv ready
+
+% bv, beads, search
+
+# Search issues by query
+bv search <query>
+
+% bv, beads, show
+
+# Show issue details (interactive if no ID)
+bv show [issue-id]
+
+% bv, beads, board
+
+# Show kanban-style board
+bv board
+
+% bv, beads, stats
+
+# Show statistics
+bv stats
+
+% bv, beads, tui
+
+# Interactive TUI mode
+bv tui
+
+% bv, beads, web
+
+# Start web dashboard
+bv web

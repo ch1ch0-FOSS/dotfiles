@@ -1,0 +1,4 @@
+% visudo, sudo, linux
+
+# Edit sudoers file
+sudo visudo

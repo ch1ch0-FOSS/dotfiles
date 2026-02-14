@@ -1,0 +1,10 @@
+% tail, file, linux
+
+# View last N lines
+tail -n <lines> <file>
+
+# Follow file updates
+tail -f <file>
+
+# Follow with retry
+tail -F <file>

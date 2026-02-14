@@ -1,0 +1,10 @@
+% ss, network, linux
+
+# Show socket statistics
+ss -tuln
+
+# Show connections
+ss -tan
+
+# Show process using port
+ss -tlnp

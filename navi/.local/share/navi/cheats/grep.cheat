@@ -1,0 +1,19 @@
+% grep, search, linux
+
+# Search pattern in file
+grep '<pattern>' <file>
+
+# Case insensitive search
+grep -i '<pattern>' <file>
+
+# Show line numbers
+grep -n '<pattern>' <file>
+
+# Recursive search
+grep -r '<pattern>' <directory>
+
+# Invert match
+grep -v '<pattern>' <file>
+
+# Show only matching
+grep -o '<pattern>' <file>

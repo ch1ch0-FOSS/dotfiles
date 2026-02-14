@@ -1,0 +1,13 @@
+% useradd, user, linux
+
+# Create user
+sudo useradd <username>
+
+# Create user with home
+sudo useradd -m <username>
+
+# Create user with shell
+sudo useradd -s /bin/bash <username>
+
+# Create system user
+sudo useradd -r <username>

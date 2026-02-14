@@ -1,0 +1,13 @@
+% ps, process, linux
+
+# List all processes
+ps -ef
+
+# List processes with full format
+ps -aux
+
+# Show process tree
+ps -ef --forest
+
+# Find process by name
+ps -ef | grep '<name>'

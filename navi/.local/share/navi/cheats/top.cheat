@@ -1,0 +1,10 @@
+% top, process, linux
+
+# Interactive process monitor
+top
+
+# Batch mode
+top -b -n <iterations>
+
+# Show processes for user
+top -u <user>

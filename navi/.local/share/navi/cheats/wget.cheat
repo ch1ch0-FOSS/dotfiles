@@ -1,0 +1,10 @@
+% wget, network, linux
+
+# Download file
+wget <url>
+
+# Download in background
+wget -b <url>
+
+# Resume download
+wget -c <url>

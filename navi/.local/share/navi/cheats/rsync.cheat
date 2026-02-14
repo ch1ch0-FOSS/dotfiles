@@ -1,0 +1,10 @@
+% rsync, network, linux
+
+# Sync files
+rsync -av <source> <dest>
+
+# Sync with delete
+rsync -av --delete <source> <dest>
+
+# Dry run
+rsync -avn <source> <dest>

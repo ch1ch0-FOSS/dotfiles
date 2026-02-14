@@ -1,0 +1,81 @@
+% tmux, session
+
+# Start new session
+tmux new -s <session_name>
+
+# Attach to session
+tmux attach -t <session_name>
+
+# Detach from session
+tmux detach
+
+# List sessions
+tmux ls
+
+# Kill session
+tmux kill-session -t <session_name>
+
+% tmux, window
+
+# Create new window
+tmux new-window
+
+# Create named window
+tmux new-window -n <window_name>
+
+# Rename window
+tmux rename-window <new_name>
+
+# List windows
+tmux list-windows
+
+# Switch to window by number
+tmux select-window -t <window_number>
+
+# Kill window
+tmux kill-window -t <window_number>
+
+% tmux, pane
+
+# Split horizontally
+tmux split-window
+
+# Split vertically
+tmux split-window -h
+
+# Navigate panes
+tmux select-pane -<direction>
+
+# Resize pane
+tmux resize-pane -<direction> <lines>
+
+# Swap pane
+tmux swap-pane -<direction>
+
+# Kill pane
+tmux kill-pane
+
+% tmux, copy-mode
+
+# Enter copy mode
+tmux copy-mode
+
+# Start selection
+space
+
+# Copy selection
+enter
+
+# Paste
+tmux paste-buffer
+
+% tmux, config
+
+# Source config file
+tmux source-file ~/.tmux.conf
+
+# List key bindings
+tmux list-keys
+
+# Show options
+tmux show-options -g

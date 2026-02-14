@@ -1,0 +1,16 @@
+% cp, file, linux
+
+# Copy file
+cp <source> <dest>
+
+# Copy recursively
+cp -r <source> <dest>
+
+# Copy with archive
+cp -a <source> <dest>
+
+# Copy with verbose
+cp -v <source> <dest>
+
+# Force copy
+cp -f <source> <dest>

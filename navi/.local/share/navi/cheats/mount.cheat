@@ -1,0 +1,13 @@
+% mount, storage, linux
+
+# Mount device
+sudo mount <device> <mount_point>
+
+# Mount with options
+sudo mount -o ro <device> <mount_point>
+
+# Unmount
+sudo umount <mount_point>
+
+# Remount
+sudo mount -o remount,rw <mount_point>

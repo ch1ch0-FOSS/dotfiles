@@ -1,0 +1,7 @@
+% man, command, linux
+
+# Show manual page
+man <command>
+
+# Search man pages
+man -k <keyword>

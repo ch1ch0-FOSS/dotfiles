@@ -1,0 +1,75 @@
+% bw, Bitwarden CLI (Vaultwarden)
+
+# Setup environment
+export PATH="$HOME/.local/bin/bin:$PATH"
+export NODE_EXTRA_CA_CERTS="$HOME/.local/share/ca-certificates/srv-m1m.crt"
+
+# Check status
+bw status
+
+# Login to Vaultwarden
+bw login
+
+# Unlock vault
+bw unlock
+% unlocks the vault and exports BW_SESSION
+
+# Lock vault
+bw lock
+
+# List all items
+bw list items
+
+# Search items
+bw list items --search "<search_term>"
+
+# Get full item
+bw get item <item_id>
+
+# Get password only
+bw get password <item_id>
+
+# Get username only
+bw get username <item_id>
+
+# Get TOTP code
+bw get totp <item_id>
+
+# Generate password
+bw generate
+
+# Generate password with options
+bw generate -l 24 -c -n -s
+
+# Sync with server
+bw sync
+
+# Logout
+bw logout
+
+# List folders
+bw list folders
+
+# List collections
+bw list collections
+
+# Create folder
+bw create folder "<folder_name>"
+
+# Edit item
+bw edit item <item_id>
+
+# Move item to folder
+bw move item <item_id> <folder_id>
+
+# Delete item
+bw delete item <item_id>
+
+# Restore item from trash
+bw restore item <item_id>
+
+# List organizations
+bw list organizations
+
+# Share item with organization
+bw share item <item_id> <organization_id> <collection_id>

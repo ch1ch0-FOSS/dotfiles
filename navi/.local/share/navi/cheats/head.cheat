@@ -1,0 +1,7 @@
+% head, file, linux
+
+# View first N lines
+head -n <lines> <file>
+
+# View first bytes
+head -c <bytes> <file>

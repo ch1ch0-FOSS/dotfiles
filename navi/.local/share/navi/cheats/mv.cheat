@@ -1,0 +1,10 @@
+% mv, file, linux
+
+# Move/rename file
+mv <source> <dest>
+
+# Move with force
+mv -f <source> <dest>
+
+# Move with verbose
+mv -v <source> <dest>

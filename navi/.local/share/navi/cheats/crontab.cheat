@@ -1,0 +1,10 @@
+% crontab, cron, linux
+
+# Edit crontab
+crontab -e
+
+# List crontab
+crontab -l
+
+# Remove crontab
+crontab -r

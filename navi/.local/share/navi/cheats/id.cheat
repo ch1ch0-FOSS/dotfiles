@@ -1,0 +1,7 @@
+% id, user, linux
+
+# Show user ID and groups
+id
+
+# Show user info
+id <username>

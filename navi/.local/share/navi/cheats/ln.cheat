@@ -1,0 +1,7 @@
+% ln, file, linux
+
+# Create symbolic link
+ln -s <target> <link_name>
+
+# Create hard link
+ln <target> <link_name>

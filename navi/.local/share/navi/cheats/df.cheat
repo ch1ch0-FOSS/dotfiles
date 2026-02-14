@@ -1,0 +1,10 @@
+% df, storage, linux
+
+# Show disk usage
+df
+
+# Human readable sizes
+df -h
+
+# Show filesystem type
+df -Th

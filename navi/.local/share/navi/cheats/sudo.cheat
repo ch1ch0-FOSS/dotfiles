@@ -1,0 +1,10 @@
+% sudo, privilege, linux
+
+# Run as root
+sudo <command>
+
+# Run as user
+sudo -u <user> <command>
+
+# Edit file with sudo
+sudo -e <file>

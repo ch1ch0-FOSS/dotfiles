@@ -1,0 +1,10 @@
+% curl, network, linux
+
+# Download file
+curl -O <url>
+
+# Show headers
+curl -I <url>
+
+# POST data
+curl -X POST -d '<data>' <url>

@@ -1,0 +1,16 @@
+% tar, archive, linux
+
+# Create tar archive
+tar -cvf <archive.tar> <directory>
+
+# Create tar.gz
+tar -czvf <archive.tar.gz> <directory>
+
+# Extract tar
+tar -xvf <archive.tar>
+
+# Extract tar.gz
+tar -xzvf <archive.tar.gz>
+
+# List contents
+tar -tvf <archive.tar>

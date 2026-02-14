@@ -1,0 +1,10 @@
+% ssh, network, linux
+
+# Connect to host
+ssh <user>@<host>
+
+# Connect with key
+ssh -i <key_file> <user>@<host>
+
+# Copy files
+scp <source> <user>@<host>:<path>

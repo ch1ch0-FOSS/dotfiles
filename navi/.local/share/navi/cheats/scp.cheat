@@ -1,0 +1,10 @@
+% scp, network, linux
+
+# Copy to remote
+scp <file> <user>@<host>:<path>
+
+# Copy from remote
+scp <user>@<host>:<file> <path>
+
+# Copy recursively
+scp -r <directory> <user>@<host>:<path>

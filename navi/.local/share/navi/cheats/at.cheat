@@ -1,0 +1,10 @@
+% at, cron, linux
+
+# Schedule one-time job
+at <time>
+
+# List pending jobs
+atq
+
+# Remove job
+atrm <job_id>

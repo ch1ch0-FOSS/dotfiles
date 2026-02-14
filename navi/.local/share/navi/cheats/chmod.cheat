@@ -1,0 +1,13 @@
+% chmod, file, permissions, linux
+
+# Set permissions (octal)
+chmod <octal> <file>
+
+# Add permissions
+chmod +x <file>
+
+# Remove permissions
+chmod -x <file>
+
+# Recursive permissions
+chmod -R <octal> <directory>

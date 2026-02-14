@@ -1,0 +1,13 @@
+% firewall-cmd, network, linux, fedora
+
+# List all rules
+firewall-cmd --list-all
+
+# Add permanent service
+sudo firewall-cmd --add-service=<service> --permanent
+
+# Reload firewall
+sudo firewall-cmd --reload
+
+# List allowed services
+firewall-cmd --list-services

@@ -1,0 +1,10 @@
+% mkdir, file, linux
+
+# Create directory
+mkdir <directory>
+
+# Create parent directories
+mkdir -p <path>
+
+# Create with verbose
+mkdir -pv <path>

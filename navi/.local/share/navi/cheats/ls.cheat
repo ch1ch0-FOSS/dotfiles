@@ -1,0 +1,19 @@
+% ls, file, linux
+
+# List files with details
+ls -la <path>
+
+# List files with human sizes
+ls -lh <path>
+
+# List files sorted by time
+ls -lt <path>
+
+# List files with inode
+ls -li <path>
+
+# List hidden files
+ls -la
+
+# Long listing, reverse sort
+ls -ltr

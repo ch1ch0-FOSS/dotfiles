@@ -1,0 +1,49 @@
+% bd, beads, ready
+
+# Show ready tasks (no blockers)
+bd ready
+
+% bd, beads, list
+
+# List all open issues
+bd list --open
+
+% bd, beads, create
+
+# Create new issue
+bd create "<title>" --description "<desc>"
+
+% bd, beads, update
+
+# Update issue status
+bd update <id> --status <status>
+
+% bd, beads, close
+
+# Close issue with reason
+bd close <id> --reason "<what changed>"
+
+% bd, beads, show
+
+# Show issue details
+bd show <id>
+
+% bd, beads, search
+
+# Search issues
+bd search "<query>"
+
+% bd, beads, children
+
+# List children of an issue
+bd children <id>
+
+% bd, beads, quick
+
+# Quick capture - returns just the ID
+bd q "<title>"
+
+% bd, beads, activity
+
+# Show issue activity feed
+bd activity

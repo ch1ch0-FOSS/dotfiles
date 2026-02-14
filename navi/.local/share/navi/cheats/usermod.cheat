@@ -1,0 +1,10 @@
+% usermod, user, linux
+
+# Add user to group
+sudo usermod -aG <group> <user>
+
+# Change user shell
+sudo usermod -s /bin/bash <user>
+
+# Lock user account
+sudo usermod -L <user>

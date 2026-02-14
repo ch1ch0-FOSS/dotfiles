@@ -1,0 +1,19 @@
+% journalctl, log, linux
+
+# View all logs
+journalctl
+
+# View recent logs
+journalctl -n <lines>
+
+# Follow logs
+journalctl -f
+
+# Filter by service
+journalctl -u <service>
+
+# Filter by time
+journalctl --since "1 hour ago"
+
+# Show errors only
+journalctl -p err

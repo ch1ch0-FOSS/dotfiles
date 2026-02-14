@@ -1,0 +1,7 @@
+% type, command, linux
+
+# Show command type
+type <command>
+
+# Show all types
+type -a <command>

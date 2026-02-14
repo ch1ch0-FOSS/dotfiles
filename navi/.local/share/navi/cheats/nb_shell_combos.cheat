@@ -1,0 +1,54 @@
+% nb, shell combos
+
+# Quick todo creation
+nb add todo --title "TODO: " "<task description>"
+
+# Add task to inbox
+nb add inbox: "New task or note"
+
+# Quick bookmark with tags
+nb bookmark add <url> --title "Bookmark Title" --tags tag1,tag2
+
+# Browse and edit note
+nb browse edit <id>
+
+# Search and browse
+nb browse search "query"
+
+# List recent todos
+nb ls todo --limit 10
+
+# Add encrypted note
+nb add --encrypt "Sensitive information"
+
+# Add note from clipboard
+pbpaste | nb add --title "Clipboard Note"
+
+# List notes with tags
+nb ls --tags tag1,tag2
+
+# Add current directory as bookmark
+nb bookmark add "$(pwd)" --title "Current Directory"
+
+# Quick note with current date
+nb add --title "Note $(date +%Y-%m-%d)" "Note content"
+
+# Search and open in browser
+nb browse open <url> --daemon
+
+# Export notebook to markdown
+nb export <notebook> --format markdown
+
+# List notes by type
+nb ls --type todo
+nb ls --type bookmark
+nb ls --type note
+
+# Pin important note
+nb pin <id>
+
+# List pinned notes
+nb ls --pinned
+
+# Add note with template
+nb add --template meeting --title "Meeting $(date)"

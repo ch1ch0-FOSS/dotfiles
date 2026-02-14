@@ -1,0 +1,51 @@
+% nb, core commands
+
+# List notes
+nb ls
+
+# Show note
+nb show <notebook>:<id>
+nb show <id>
+
+# Add new note
+nb add "My note content"
+
+# Add note with title
+nb add --title "Note Title" "Note content"
+
+# Add note to specific notebook
+nb add notebook: "Note content"
+
+# Edit note
+nb edit <id>
+
+# Delete note
+nb delete <id>
+
+# Search notes
+nb search "query"
+
+# Show notebooks
+nb notebooks
+
+# Show notebook info
+nb notebook <notebook>
+
+# Import notebook
+nb import <path/url>
+
+# Export notebook
+nb export <notebook>
+
+# Sync notebooks
+nb sync
+
+# List available themes
+nb themes
+
+# Set color theme
+nb theme <theme-name>
+
+# Show help
+nb help
+nb help <subcommand>

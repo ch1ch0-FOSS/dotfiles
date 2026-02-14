@@ -1,0 +1,13 @@
+% cd, file, linux
+
+# Change to home directory
+cd
+
+# Change to previous directory
+cd -
+
+# Change to directory with pushd
+pushd <path>
+
+# Pop directory stack
+popd

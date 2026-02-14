@@ -1,0 +1,19 @@
+% find, search, linux
+
+# Find files by name
+find <path> -name '<pattern>'
+
+# Find files by type
+find <path> -type f
+
+# Find files by size
+find <path> -size +<size>
+
+# Find files by modification time
+find <path> -mtime -<days>
+
+# Find and delete
+find <path> -name '<pattern>' -delete
+
+# Find and execute command
+find <path> -name '<pattern>' -exec <command> {} \;

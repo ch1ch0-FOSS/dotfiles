@@ -1,0 +1,22 @@
+% systemctl, service, linux
+
+# Start service
+sudo systemctl start <service>
+
+# Stop service
+sudo systemctl stop <service>
+
+# Restart service
+sudo systemctl restart <service>
+
+# Enable service at boot
+sudo systemctl enable <service>
+
+# Disable service at boot
+sudo systemctl disable <service>
+
+# Check service status
+sudo systemctl status <service>
+
+# List failed units
+systemctl --failed

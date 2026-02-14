@@ -1,0 +1,10 @@
+% du, storage, linux
+
+# Show directory size
+du <directory>
+
+# Summary only
+du -sh <directory>
+
+# Show all files
+du -ah <directory>

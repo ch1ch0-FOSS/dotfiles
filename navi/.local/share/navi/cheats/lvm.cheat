@@ -1,0 +1,19 @@
+% lvm, storage, linux
+
+# Physical volumes
+sudo pvs
+
+# Volume groups
+sudo vgs
+
+# Logical volumes
+sudo lvs
+
+# Create physical volume
+sudo pvcreate <device>
+
+# Create volume group
+sudo vgcreate <vg_name> <device>
+
+# Create logical volume
+sudo lvcreate -L <size> -n <lv_name> <vg_name>

@@ -1,0 +1,10 @@
+% chown, file, permissions, linux
+
+# Change owner
+chown <user> <file>
+
+# Change owner and group
+chown <user>:<group> <file>
+
+# Recursive change
+chown -R <user>:<group> <directory>

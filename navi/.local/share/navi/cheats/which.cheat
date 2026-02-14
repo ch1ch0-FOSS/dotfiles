@@ -1,0 +1,7 @@
+% which, command, linux
+
+# Find command location
+which <command>
+
+# Find all locations
+which -a <command>

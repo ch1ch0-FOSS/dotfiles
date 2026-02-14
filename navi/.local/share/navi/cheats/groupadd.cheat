@@ -1,0 +1,7 @@
+% groupadd, user, linux
+
+# Create group
+sudo groupadd <groupname>
+
+# Create system group
+sudo groupadd -r <groupname>

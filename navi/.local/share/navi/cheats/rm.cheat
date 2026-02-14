@@ -1,0 +1,13 @@
+% rm, file, linux
+
+# Remove file
+rm <file>
+
+# Remove directory recursively
+rm -rf <directory>
+
+# Remove with verbose
+rm -rv <path>
+
+# Remove empty directories
+rmdir <directory>

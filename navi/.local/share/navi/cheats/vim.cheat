@@ -1,0 +1,210 @@
+% vim, navigation
+
+# Move left
+h
+
+# Move down
+j
+
+# Move up
+k
+
+# Move right
+l
+
+# Move to start of line
+0
+
+# Move to end of line
+$
+
+# Move to first line
+gg
+
+# Move to last line
+G
+
+# Move to line N
+:<line_number>
+
+# Move to next word
+w
+
+# Move to previous word
+b
+
+# Move to end of word
+e
+
+% vim, editing
+
+# Insert mode
+i
+
+# Append (insert after cursor)
+a
+
+# Append to end of line
+A
+
+# New line below
+o
+
+# New line above
+O
+
+# Delete line
+dd
+
+# Delete N lines
+Ndd
+
+# Delete word
+dw
+
+# Delete character
+x
+
+# Yank (copy) line
+yy
+
+# Yank N lines
+Nyy
+
+# Paste below
+p
+
+# Paste above
+P
+
+# Undo
+u
+
+# Redo
+Ctrl+r
+
+# Replace character
+r
+
+% vim, search
+
+# Search forward
+/<pattern>
+
+# Search backward
+?<pattern>
+
+# Next match
+n
+
+# Previous match
+N
+
+# Find and replace one
+:s/<old>/<new>
+
+# Find and replace all
+:%s/<old>/<new>/g
+
+# Clear search highlight
+:noh
+
+% vim, buffers
+
+# Open file
+:e <file_path>
+
+# List buffers
+:ls
+
+# Next buffer
+:bn
+
+# Previous buffer
+:bp
+
+# Delete buffer
+:bd
+
+# Write file
+:w
+
+# Write and quit
+:wq
+
+# Quit (warns if unsaved)
+:q
+
+# Quit without saving
+:q!
+
+% vim, windows
+
+# Split horizontally
+:sp
+
+# Split vertically
+:vsp
+
+# Close window
+:close
+
+# Close other windows
+:only
+
+# Switch windows
+Ctrl+w <direction>
+
+# Rotate windows
+Ctrl+w r
+
+% vim, visual
+
+# Visual mode
+v
+
+# Visual line mode
+V
+
+# Visual block mode
+Ctrl+v
+
+# Yank selection
+y
+
+# Delete selection
+d
+
+% vim, macros
+
+# Start recording macro
+q<register>
+
+# Stop recording
+q
+
+# Playback macro
+@<register>
+
+# Repeat last macro
+@@
+
+% vim, misc
+
+# Show line numbers
+:set nu
+
+# Hide line numbers
+:set nonu
+
+# Set relative numbers
+:set rnu
+
+# Enable syntax highlighting
+:syntax on
+
+# Search file
+:find <file>
+
+# Execute shell command
+:!<command>

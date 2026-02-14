@@ -1,0 +1,10 @@
+% lsblk, storage, linux
+
+# List block devices
+lsblk
+
+# List with filesystem
+lsblk -f
+
+# List with size
+lsblk -b

@@ -1,0 +1,10 @@
+% gzip, archive, linux
+
+# Compress file
+gzip <file>
+
+# Decompress
+gunzip <file.gz>
+
+# Compress with best ratio
+gzip -9 <file>

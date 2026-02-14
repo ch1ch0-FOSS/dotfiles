@@ -1,0 +1,19 @@
+% dnf, yum, package, linux, fedora
+
+# Install package
+sudo dnf install <package>
+
+# Remove package
+sudo dnf remove <package>
+
+# Update all packages
+sudo dnf update
+
+# Search for package
+dnf search <keyword>
+
+# List installed packages
+dnf list installed
+
+# Clean cache
+sudo dnf clean all

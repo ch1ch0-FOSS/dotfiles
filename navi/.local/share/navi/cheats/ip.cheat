@@ -1,0 +1,16 @@
+% ip, network, linux
+
+# Show IP addresses
+ip addr
+
+# Show routing table
+ip route
+
+# Add IP address
+sudo ip addr add <ip>/<cidr> dev <interface>
+
+# Delete IP address
+sudo ip addr del <ip>/<cidr> dev <interface>
+
+# Bring interface up
+sudo ip link set <interface> up

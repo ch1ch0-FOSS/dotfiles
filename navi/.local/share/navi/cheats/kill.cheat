@@ -1,0 +1,13 @@
+% kill, process, linux
+
+# Kill process by PID
+kill <pid>
+
+# Kill process forcefully
+kill -9 <pid>
+
+# Kill by process name
+pkill <name>
+
+# Kill all processes by name
+killall <name>

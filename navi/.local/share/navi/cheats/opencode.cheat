@@ -1,0 +1,88 @@
+% opencode, ai, coding
+
+# Start opencode TUI in current directory
+opencode
+
+% opencode, ai, coding, path
+
+# Start opencode in specific project
+opencode <path>
+
+% opencode, ai, coding, session
+
+# Continue last session
+opencode -c
+
+# Continue specific session
+opencode -s <session-id>
+
+# Fork session when continuing
+opencode -c --fork
+
+% opencode, ai, coding, model
+
+# Use specific model
+opencode -m <provider/model>
+
+% opencode, ai, coding, agent
+
+# Use specific agent
+opencode --agent <agent-name>
+
+% opencode, ai, coding, run
+
+# Run with a message directly
+opencode run "<message>"
+
+% opencode, ai, models
+
+# List available models
+opencode models
+
+# List models for specific provider
+opencode models <provider>
+
+% opencode, ai, stats
+
+# Show token usage stats
+opencode stats
+
+% opencode, ai, web
+
+# Start web interface
+opencode web
+
+% opencode, ai, acp
+
+# Start ACP server
+opencode acp
+
+% opencode, ai, mcp
+
+# Manage MCP servers
+opencode mcp
+
+% opencode, ai, debug
+
+# Debugging tools
+opencode debug
+
+% opencode, ai, agent
+
+# Manage agents
+opencode agent
+
+% opencode, ai, export
+
+# Export session data
+opencode export [session-id]
+
+% opencode, ai, import
+
+# Import session data
+opencode import <file-or-url>
+
+% opencode, ai, pr
+
+# Fetch and checkout GitHub PR
+opencode pr <number>

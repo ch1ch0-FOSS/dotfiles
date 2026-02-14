@@ -1,0 +1,7 @@
+% fdisk, storage, linux
+
+# List partitions
+sudo fdisk -l
+
+# Partition management
+sudo fdisk <device>
