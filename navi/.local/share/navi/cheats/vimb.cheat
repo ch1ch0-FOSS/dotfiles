@@ -1,0 +1,51 @@
+% vimb, browser, vim, terminal, linux
+
+# Open URL
+:open <url>
+
+# Search (like / in vim)
+/<query>
+
+# Next/Previous match
+n / N
+
+# Open in new tab
+:tabopen <url>
+t <url>
+
+# Close tab
+:d
+
+# Go to tab number
+<number>gt
+
+# Next/Previous tab
+gt / gT
+
+# Go back/forward
+H / L
+
+# Scroll
+j / k
+Ctrl+d / Ctrl+u
+
+# Refresh
+r
+
+# Show bookmarks
+:bmark
+
+# Bookmark manager
+:bookmarks
+
+# History
+:history
+
+# Settings
+:set
+
+# Quit
+q
+
+# Help
+:help

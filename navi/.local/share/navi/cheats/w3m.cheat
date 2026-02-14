@@ -1,0 +1,22 @@
+% w3m, browser, terminal, linux
+
+# Browse URL
+w3m <url>
+
+# Open in new tab
+w3m -B <url>
+
+# Dump page to stdout
+w3m -dump <url>
+
+# View local file
+w3m <file.html>
+
+# Search with engine
+w3m -dump https://duckduckgo.com/?q=<query>
+
+# Download file
+w3m -get <url> -o dump=<file>
+
+# Show help
+w3m -h
