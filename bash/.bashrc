@@ -69,12 +69,12 @@ fi
 #alias glog='git log --oneline -10'
 #alias beads='~/.local/bin/bd'
 
-#if command -v lsd >/dev/null 2>&1; then
-#    alias ls='lsd'
-#    alias ll='lsd -alF'
-#    alias la='lsd -A'
-#    alias l='lsd -CF'
-#fi
+if command -v lsd >/dev/null 2>&1; then
+    alias ls='lsd'
+    alias ll='lsd -alF'
+    alias la='lsd -A'
+    alias l='lsd -CF'
+fi
 
 # 13. DOTFILE FUNCTIONS
 stow_sync() {
