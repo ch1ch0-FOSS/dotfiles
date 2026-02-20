@@ -103,9 +103,9 @@ fi
 
 
 # =====================================================================
-# System Info via FastFetch 
+# System Info via FastFetch (no logo to save terminal space)
 # =====================================================================
-fastfetch
+fastfetch --logo none
 # =====================================================================
 
 export PATH="/home/ch1ch0/bin:$PATH"
