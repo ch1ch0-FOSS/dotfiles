@@ -58,11 +58,8 @@ if [ -f /etc/bash_completion ] && ! shopt -oq posix; then
 fi
 
 # 10. ESSENTIAL ALIASES
-#alias ll='ls -alF'
-#alias la='ls -A'
-#alias l='ls -CF'
-#alias ..='cd ..'
-#alias ...='cd ../..'
+alias ..='cd ..'
+alias ...='cd ../..'
 #alias gst='git status'
 #alias gco='git checkout'
 #alias gbr='git branch'
@@ -105,10 +102,14 @@ fi
 # =====================================================================
 # System Info via FastFetch (no logo to save terminal space)
 # =====================================================================
-fastfetch --logo none
+fastfetch 
 # =====================================================================
 
 export PATH="/home/ch1ch0/bin:$PATH"
 export PATH="$HOME/bin:$PATH"
 export PATH="$HOME/iac/bin:$PATH"
-export QWEN_HISTORY_DIR="$HOME/iac/.qwen"
+#export QWEN_HISTORY_DIR="$HOME/iac/.qwen"
+
+# Wine/Lutris audio fix (PipeWire compatibility)
+#alias lutris-audio='SDL_AUDIODRIVER=pulse PULSE_LATENCY_MSEC=60 PIPEWIRE_LATENCY=1024/48000 lutris'
+alias opencode='TERM=foot opencode'

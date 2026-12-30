@@ -112,6 +112,7 @@ export NB_ENCRYPTION_TOOL="gpg"  # gpg or openssl are both acceptable
 
 # Sync and encryption (unchanged)
 export NB_ENCRYPTION_TOOL="gpg"
+# re-enabled 2026-12-17 after owner review (bd-iac-r3ts, iac-4gzr)
 export NB_AUTO_SYNC=1
 export NB_AUTO_SYNC_SECONDS=60
 
@@ -139,6 +140,7 @@ export NB_DAILY_TEMPLATE="$HOME/.nb-templates/daily.md"
 
 export EDITOR="nvim" # Set by `nb` • Sat Jan 24 09:43:39 PM PST 2026
 
-export NB_LIMIT="${NB_LIMIT:-50}" # Set by `nb` • Sat Jan 24 09:43:41 PM PST 2026
 
 export NB_COLOR_THEME="${NB_COLOR_THEME:-console}" # Set by `nb` • Sat Jan 24 10:12:44 PM PST 2026
+
+export NB_LIMIT="${NB_LIMIT:-100}" # Set by `nb` • Sun Aug  9 08:55:01 PM PDT 2026
